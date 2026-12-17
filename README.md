@@ -1,7 +1,7 @@
 # gifs-i-like
 just gifs that i like
 
-![spooky](spookyscareskeletons.gif)
+![spooky](spookyscareskeletonsS.gif)
 ![Blue](blue.gif)
 ![Butterflies](butterflies.gif)
 ![Códigos Vermelho](codigos%20vermeio.gif)
